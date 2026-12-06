@@ -15,3 +15,4 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+<img width="489" height="154" alt="image" src="https://github.com/user-attachments/assets/8cce404e-1b4c-4c3d-b547-ab36585aed20" />
